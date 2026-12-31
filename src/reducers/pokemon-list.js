@@ -1,12 +1,12 @@
 const pokemonListReducer = (state, action) => {
   switch (action.type) {
     case "SEARCH_POKEMON": {
-      if (action.payload.name === "") {
+      if (action.payload.query === "") {
         return state;
       }
 
       const filteredPokemonList = state.pokemonList.filter(e =>
-        e.name.toLowerCase().includes(action.payload.name.toLowerCase())
+        e.name.toLowerCase().includes(action.payload.query.toLowerCase())
       );
 
       if (filteredPokemonList.length === 0) {
