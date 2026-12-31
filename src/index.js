@@ -8,8 +8,7 @@ import { Provider } from "react-redux";
 import pokemonListReducer from './reducers/pokemon-list';
 
 const initialState = {
-  pokemonList: data,
-  filteredPokemonList: []
+  pokemonList: data
 };
 
 const store = createStore(pokemonListReducer, initialState);

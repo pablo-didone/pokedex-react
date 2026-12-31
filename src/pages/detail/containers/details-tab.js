@@ -3,7 +3,7 @@ import DetailsTabLayout from "../components/details-tab-layout";
 
 class DetailsTab extends Component {
   state = {
-    selectedTab: 1
+    selectedTab: 0
   };
 
   selectTab = tab => {
